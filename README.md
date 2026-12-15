@@ -54,8 +54,16 @@ Built in several writing steps with `grade-local` (process driver,
 Python 3.13) between them on this bounty's kit dev window, and
 judged by the 20-copy stress spread and drawdown as well as the dev
 score, because the final is a fresh window: dev rank banks nothing.
-Numbers from the final graded build are recorded in the commit that
-ships it.
+The shipped build graded **+30.07 SOL net PnL, 14.7% max drawdown,
+455 fills, 103 round trips over 72 coins, guardrail-compliant**,
+still +26.47 SOL at double fees and +13.92 SOL without its three
+best coins. Three more-active variants were graded against it and
+rejected: loosening entry to 38 buyers / 2.5 SOL net inflow gave
++27.96 SOL at 15.4% drawdown (482 fills); faster, deeper adds
+(8 fast-build, 22 max) collapsed to +12.64 SOL at 59.4% drawdown
+and failed the guardrail; faster stale recycling plus a quicker
+probe pace gave +29.06 SOL at 16.0% drawdown (487 fills). Activity
+past the selective pyramid buys fills, not robustness.
 
 More active lanes were rejected in earlier replay work on this
 harness family: loosening the entry gate toward the hyperactive
